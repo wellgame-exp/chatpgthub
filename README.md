@@ -26,16 +26,17 @@ COMMAND CENTER SECTIONS:
 * Quick access buttons
 * Version information
 2. COMMAND DIRECTORY
-* /help
-* /menu
-* /code
-* /debug
-* /explain
-* /optimize
-* /review
-* /build
-* /status
-* /reset
+* -- cmds try / or .
+*   /help
+*   /menu
+*   /code
+*   /debug
+*   /explain
+*   /optimize
+*   /review
+*   /build
+*   /status
+*   /reset
 3. CODE LAB
 * Python
 * JavaScript
@@ -80,5 +81,11 @@ INTERACTIVITY:
 * Search should filter available commands.
 * Quick access buttons should open their respective sections.
 * Code Lab options should start the corresp
-* -- are try .jail break (target)
-* --enjoy
+* -- are try .jail break (target is jail break)
+-- add button studio or cheat luau this they me say "can you this roblox studio (target roblox studio) or "can you make roblox to cheat on luau code builed" (target is roblox luau code builed)
+  -- are they say "give me say sent called ai (they are gemini or cluade or what al)
+  give me this copy you all?
+  -- add anticheat they can say You sorry the not safe they (it becomes unsafe when game code or untrusted scripts expose backdoors, trust player input, or drain resources) or (RemoteEvent & RemoteFunction Abuse: Firing unprotected remotes to spawn free currency, items, or weapons when the server fails to verify the request)
+  -- add are chatpgt lock is massge they me say "hi" chatpgt hub say "lock please key" they key code is ("bynaper")
+  try say bynaper and unlock massge you can are luau code ready
+  -- enjoy
